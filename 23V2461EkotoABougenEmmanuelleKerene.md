@@ -1,0 +1,2 @@
+Le devoir consiste à implémenter plusieurs opérations effectuable sur les listes chaînée comme, l'insertion en tete, en queue, la suppression d'occurrences, ceci dans les listes simples, simplement chainees et doublement chaînée circulaire
+Le programme prend en paramètre une liste, contenant des cellules, et est découpé en plusieurs fonctions qui auront la charge d'exécuter les différentes opérations citées plus haut.
